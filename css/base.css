@@ -1,0 +1,64 @@
+/* Базові стилі СтудТрекера. Змінні кольорів — за STYLE.md */
+:root {
+  --color-primary: #2f6fed;
+  --color-primary-dark: #1f4fb5;
+  --color-accent: #f5a623;
+  --color-danger: #d64545;
+  --color-text: #1f2933;
+  --color-bg: #f7f9fc;
+  --color-white: #ffffff;
+  --color-border: #d9e2ec;
+  --space: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+/* Контейнер для вмісту по центру сторінки */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 var(--space);
+}
+
+/* Кнопка-посилання */
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.button:hover {
+  background: var(--color-primary-dark);
+}
