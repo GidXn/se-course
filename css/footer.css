@@ -1,1 +1,23 @@
-/* Стилі футера. Заповнюється у гілці feature-home-footer */
+/* Футер сайту */
+.site-footer {
+  padding: 24px 0;
+  background: var(--color-text);
+  color: var(--color-white);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space);
+}
+
+.footer-nav {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.site-footer a {
+  color: var(--color-white);
+}
