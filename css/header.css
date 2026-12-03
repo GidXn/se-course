@@ -35,3 +35,18 @@
 .site-nav a:hover {
   color: var(--color-primary);
 }
+
+/* Поточна сторінка в меню */
+.site-nav a[aria-current="page"] {
+  color: var(--color-primary);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+/* Мобільні екрани: меню переноситься під логотип */
+@media (max-width: 600px) {
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+  }
+}
