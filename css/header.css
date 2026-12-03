@@ -1,1 +1,52 @@
-/* Стилі шапки. Заповнюється у гілці feature-home-header */
+/* Шапка сайту */
+.site-header {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space);
+  min-height: 64px;
+}
+
+.site-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+/* Навігаційне меню */
+.nav-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.site-nav a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--color-primary);
+}
+
+/* Поточна сторінка в меню */
+.site-nav a[aria-current="page"] {
+  color: var(--color-primary);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+/* Мобільні екрани: меню переноситься під логотип */
+@media (max-width: 600px) {
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+  }
+}
