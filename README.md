@@ -20,6 +20,12 @@
   - `assets/css/` — стилі: `base.css` (базові стилі й змінні кольорів `:root`, прикріплення футера донизу), `header.css` (шапка й меню), `content.css` (головний блок і картки), `footer.css` (футер).
   - `assets/js/` — скрипти (поки порожня).
   - `assets/images/` — зображення (поки порожня).
+- `docs/` — документи проєкту.
+  - `docs/SRS.md` — специфікація вимог (версія 2).
+  - `docs/use-case.md` — use case діаграма.
+  - `docs/sitemap.md` — карта сайту.
+  - `docs/test-cases.md` — тест-кейси й результати перевірки.
+- `.gitignore` — файли, які не потрапляють у репозиторій.
 - `README.md` — цей файл: опис проєкту й карта репозиторію.
 - `CONTRIBUTING.md` — короткий гід, як додати нову сторінку на сайт.
 - `STYLE.md` — правила кодування команди: імена файлів, відступи, кольори, коміти й гілки.
@@ -41,6 +47,17 @@ flowchart TD
     H <--> C[Про команду]
     H <--> D[Контакти]
 ```
+
+## Документація
+
+| Документ | Файл |
+|---|---|
+| Специфікація вимог (SRS, версія 2) | [docs/SRS.md](docs/SRS.md) |
+| Use case діаграма | [docs/use-case.md](docs/use-case.md) |
+| Карта сайту (sitemap) | [docs/sitemap.md](docs/sitemap.md) |
+| Тест-кейси (18 кейсів, 17 Pass і 1 Fail) | [docs/test-cases.md](docs/test-cases.md) |
+| Гід для учасників | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Правила кодування | [STYLE.md](STYLE.md) |
 
 ## Як долучитися
 
